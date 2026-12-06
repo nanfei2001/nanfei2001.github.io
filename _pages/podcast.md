@@ -26,19 +26,19 @@ author_profile: true
 Latest Episode
 ==============
 
-### Everyone Asks Whether AI Will Replace Mathematicians. Why Did Mathematics Become a Profession?
+### How Can We Trust an AI-Generated Mathematical Proof? A Conversation About Lean
 
-<span lang="zh-CN">EP09｜都在问 AI 会不会取代数学家，可数学家为什么会成为一种职业？</span>
+<span lang="zh-CN">EP10｜我们为什么相信AI的数学证明是对的？Lean 究竟是什么？和 Lean 中文社区发起人聊聊 AI 时代的数学</span>
 
-*In Mandarin · 59 min · November 15, 2026*
+*In Mandarin · 100 min · December 3, 2026*
 
-In this episode, I speak with Keyao Peng (彭柯尧), a mathematics postdoc at Université de Bourgogne, about what it means to understand a mathematical idea rather than just follow a proof. Peng describes understanding as reconstructing an idea for yourself. We also discuss how AI might affect pure and applied mathematics differently and what might make it possible to do research outside universities.
+In this episode, I speak with 子鱼, a founder of the Chinese Lean community, about how Lean checks mathematical proofs, why a formally checked statement can differ from the question we meant to ask, and how AI might change the work of mathematicians.
 
-<a href="https://podcasts.apple.com/us/podcast/ep09-%E9%83%BD%E5%9C%A8%E9%97%AE-ai-%E4%BC%9A%E4%B8%8D%E4%BC%9A%E5%8F%96%E4%BB%A3%E6%95%B0%E5%AD%A6%E5%AE%B6-%E5%8F%AF%E6%95%B0%E5%AD%A6%E5%AE%B6%E4%B8%BA%E4%BB%80%E4%B9%88%E4%BC%9A%E6%88%90%E4%B8%BA%E4%B8%80%E7%A7%8D%E8%81%8C%E4%B8%9A/id6792171887?i=1000802049244" class="btn btn--small">Listen on Apple Podcasts</a>
-<a href="https://open.spotify.com/episode/5CgQifDpnYOaPBJtCDYQAi" class="btn btn--small">Listen on Spotify</a>
-<a href="https://www.xiaoyuzhoufm.com/episode/6af97159a4a79edf13798bf1" class="btn btn--small">Listen on 小宇宙</a>
+<a href="https://podcasts.apple.com/us/podcast/id6792171887?i=1000805387791" class="btn btn--small">Listen on Apple Podcasts</a>
+<a href="https://open.spotify.com/episode/1jRomC8phplxIgzavNhh9n" class="btn btn--small">Listen on Spotify</a>
+<a href="https://www.xiaoyuzhoufm.com/episode/6b105d498b841ef58e51a6f4" class="btn btn--small">Listen on 小宇宙</a>
 
-<iframe style="border-radius: 12px; margin-top: 1rem;" src="https://open.spotify.com/embed/episode/5CgQifDpnYOaPBJtCDYQAi" width="100%" height="152" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Play the latest episode on Spotify"></iframe>
+<iframe style="border-radius: 12px; margin-top: 1rem;" src="https://open.spotify.com/embed/episode/1jRomC8phplxIgzavNhh9n" width="100%" height="152" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="Play the latest episode on Spotify"></iframe>
 
 All Episodes
 ============
