@@ -44,6 +44,7 @@ All Episodes
 ============
 
 <ol class="episode-list" reversed>
+  <li><a href="https://www.xiaoyuzhoufm.com/episode/6b105d498b841ef58e51a6f4"><strong>EP10</strong>｜<span lang="zh-CN">我们为什么相信AI的数学证明是对的？Lean 究竟是什么？和 Lean 中文社区发起人聊聊 AI 时代的数学</span></a><br><small>100 min · With 子鱼, a founder of the Chinese Lean community, on how Lean checks proofs and how AI might change the work of mathematicians.</small></li>
   <li><a href="https://www.xiaoyuzhoufm.com/episode/6af97159a4a79edf13798bf1"><strong>EP09</strong>｜<span lang="zh-CN">都在问 AI 会不会取代数学家，可数学家为什么会成为一种职业？</span></a><br><small>59 min · With Keyao Peng (彭柯尧), mathematics postdoc at Université de Bourgogne, on what it means to really understand mathematics in the age of AI.</small></li>
   <li><a href="https://www.xiaoyuzhoufm.com/episode/6ae719dd97726cd4675af8c6"><strong>EP08</strong>｜<span lang="zh-CN">“人只有疯狂地爱上什么，才能维持生命力”：和化学博士聊聊生存危机</span></a><br><small>81 min · With a chemistry Ph.D. student on film photography, whether AI devalues craft and effort, and the worry of automated labs.</small></li>
   <li><a href="https://www.xiaoyuzhoufm.com/episode/6acac19b195d838e2aeff567"><strong>EP07</strong>｜<span lang="zh-CN">OpenAI 宣布攻克千禧年难题，专门研究流体的数学家怎么看？</span></a><br><small>81 min · With 李林峰, assistant professor of mathematics at SUSTech, on the claimed Navier–Stokes result and how AI changes research and mentoring.</small></li>
