@@ -26,7 +26,7 @@ Podcast
 ======
 I host *The Next Elevator* (下一部电梯), a Mandarin conversational podcast about open-ended questions raised by AI: work, intelligence, social forms, and the relationship between people and AI. The show looks beyond technical and commercial narratives, and is available on Apple Podcasts, Spotify, and Xiaoyuzhou.
 
-**Latest episode:** [EP09｜都在问 AI 会不会取代数学家，可数学家为什么会成为一种职业？](https://www.xiaoyuzhoufm.com/episode/6af97159a4a79edf13798bf1) (59 min, Nov 2026)
+**Latest episode:** [EP10｜我们为什么相信AI的数学证明是对的？Lean 究竟是什么？和 Lean 中文社区发起人聊聊 AI 时代的数学](https://www.xiaoyuzhoufm.com/episode/6b105d498b841ef58e51a6f4) (100 min, Dec 2026)
 
 [All episodes](/podcast/)
 
