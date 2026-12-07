@@ -30,4 +30,4 @@ I host *The Next Elevator* (下一部电梯), a Mandarin conversational podcast 
 
 [All episodes](/podcast/)
 
-I also keep occasional technical notes (convex-optimization duality, finite element methods) on my [blog](/blog/).
+I also keep occasional technical notes on my [blog](/blog/).
